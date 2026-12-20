@@ -93,5 +93,5 @@ itemsBar.innerHTML = `
 <a href="">[1] INVENTORY</a>
 <a href="">[2] HELP / COMMANDS</a>
 <a href="">[3] ABOUT</a>
-<a href="https://habadolad.com/">[4] AUTHOR</a>
+<a href="https://habadolad.com/ target="_blank"">[4] AUTHOR</a>
 `;
