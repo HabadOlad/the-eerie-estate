@@ -158,3 +158,12 @@ html {
 .IntroductionPhrase {
   text-align: center;
 }
+
+@media (max-width: 600px) {
+  .IntroductionArt {
+    display: none;
+  }
+  .IntroductionArtMobile {
+    display: block;
+  }
+}
