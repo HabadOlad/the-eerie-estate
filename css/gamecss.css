@@ -17,10 +17,10 @@ html {
   );
   height: 100%;
   margin: 0;
-  /* Dark blue/purple background for a retro theme */
-  background-color: black;
+  /* Dark grey background for a retro theme */
+  background-color: #2b2b2b;
   font-family: "VT323", monospace;
-  color: #e0e0e0; /* Light green/cyan text color */
+  color: #c0c0c0;
   font-size: 25px;
   display: flex; /* Added */
   flex-direction: column; /* Added */
@@ -139,7 +139,7 @@ html {
   line-height: 1;
   margin: 0 auto;
   width: max-content;
-  color: #ffb000;
+  color: #d23c3c;
   font-size: 13px;
   text-shadow: none;
 }
@@ -150,7 +150,7 @@ html {
   line-height: 1;
   margin: 0 auto;
   width: max-content;
-  color: #ffb000;
+  color: #d23c3c;
   font-size: 14px;
   text-shadow: none;
 }
