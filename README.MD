@@ -1,10 +1,12 @@
+![The Eerie Estate title screen: dripping blood-red letters on a dark grey background](assets/title-screen.png)
+
 ```
  _____________________________________________________________
 |                                                             |
 |                     THE EERIE ESTATE                        |
 |                   An Interactive Horror                     |
 |                                                             |
-|        Copyright (c) 2026 HabadCorp. All rights reserved.   |
+|        Copyright (c) 2024 HabadCorp. All rights reserved.   |
 |             Release 0 / Serial number 261221                |
 |_____________________________________________________________|
 ```
@@ -17,9 +19,9 @@
 
 ## A Note Found Nailed to the Door
 
-> _To whoever reads this,_
+> _Welcome to the Eerie Estate._
 >
-> _If you have come this far, the soldiers are still behind you and the rain will not stop. The door is not locked. It has never needed to be._
+> _If you have come this far, you are lost, and the rain will not stop. The door is not locked. It has never needed to be._
 >
 > _Mind the butler. Do not play the piano. And whatever you do, do not overstay your welcome._
 >
@@ -29,9 +31,11 @@
 
 ## About the Story
 
-You are on the run. Enemy soldiers have tracked you through the night, and the storm has left you soaked and desperate. Then, through the trees, you find it: a dingy, battered old house that nobody seems to have lived in for a very long time.
+You are lost. It is raining, it is late, and you can't remember the walk here. All you have is a letter in your pocket. You are expected for dinner, it says, and your place is laid.
 
-A cold breeze whispers your name through the cracks in the door.
+The house in front of you isn't on any map. It only turns up for people who are lost.
+
+Something behind the door would like to know your name.
 
 The Eerie Estate is a text adventure. There are no pictures to click and no buttons to mash. You read, you think, and you **type what you want to do**. The house answers.
 
@@ -88,8 +92,12 @@ _This is a preview of how a game might go. What you see in the real game may dif
 
 ```
 Front Gate
-Before you stands a dingy, battered old wooden door. Heavy rain
-pours down.
+Rain. A battered old door. You don't remember the walk here.
+A note is nailed to the wood.
+
+>EXAMINE LETTER
+You are expected for dinner. Your place is laid.
+The rain has smudged the name of your host.
 
 >OPEN DOOR
 The door swings inward with a long, unhappy creak.
