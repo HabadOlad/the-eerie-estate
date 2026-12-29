@@ -97,19 +97,50 @@ html {
 
 .itemsbar {
   position: sticky;
-  bottom: 0; /* CHANGED from top: 0 to stick to the bottom */
+  bottom: 0;
   left: 0;
   width: 100%;
   background-color: #ffffff;
   color: #000000;
   display: flex;
   justify-content: space-between;
+  flex-wrap: wrap; /* if it still can't fit, move to a new line instead of squashing */
+  gap: 4px 12px; /* space between the buttons */
   padding: 4px 20px;
   box-sizing: border-box;
   z-index: 9999;
   font-family: "VT323", monospace;
   font-size: 25px;
   text-transform: uppercase;
+}
+
+/* The buttons and the AUTHOR link inside the bar */
+.itemsbar button,
+.itemsbar a {
+  background: none; /* remove the grey box */
+  border: none; /* remove the border */
+  padding: 0;
+  color: inherit; /* same black as the bar (fixes the blue link) */
+  font: inherit; /* same font and size as the bar */
+  text-transform: inherit;
+  text-decoration: none; /* remove the link underline */
+  white-space: nowrap; /* never split a label across lines */
+  cursor: pointer; /* hand cursor on hover */
+}
+
+/* A hint that they're clickable */
+.itemsbar button:hover,
+.itemsbar a:hover {
+  text-decoration: underline;
+}
+
+/* Phones: smaller text in both bars */
+@media (max-width: 600px) {
+  .itemsbar,
+  #status-bar {
+    font-size: 18px;
+    padding: 4px 12px;
+  }
 }
 
 /* --- Input Area --- */
