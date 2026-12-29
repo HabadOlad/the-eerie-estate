@@ -3,6 +3,7 @@ const statsBar = document.querySelector(".stats");
 const inputEl = document.getElementById("input");
 const outputEl = document.getElementById("output");
 const nameprompt = document.getElementById("nameprompt");
+inputEl.focus({ preventScroll: true });
 
 let playerName = "";
 
