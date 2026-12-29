@@ -151,8 +151,9 @@ html {
   margin: 0 auto;
   width: max-content;
   color: #d23c3c;
-  font-size: 14px;
+  font-size: 2.6vw;
   text-shadow: none;
+  font-family: Menlo, "DejaVu Sans Mono", monospace;
 }
 
 .IntroductionPhrase {
