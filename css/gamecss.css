@@ -8,6 +8,12 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: "ArtFont";
+  src: url("../assets/fonts/DejaVuSansMono.ttf") format("truetype");
+  font-display: swap;
+}
+
 body,
 html {
   background-image: repeating-linear-gradient(
@@ -142,6 +148,7 @@ html {
   color: #d23c3c;
   font-size: 13px;
   text-shadow: none;
+  font-family: "ArtFont", monospace;
 }
 
 .IntroductionArtMobile {
@@ -153,7 +160,7 @@ html {
   color: #d23c3c;
   font-size: 2.6vw;
   text-shadow: none;
-  font-family: Menlo, "DejaVu Sans Mono", monospace;
+  font-family: "ArtFont", monospace;
 }
 
 .IntroductionPhrase {
