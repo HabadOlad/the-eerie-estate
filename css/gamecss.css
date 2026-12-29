@@ -134,12 +134,14 @@ html {
   text-decoration: underline;
 }
 
-/* Phones: smaller text in both bars */
 @media (max-width: 600px) {
   .itemsbar,
   #status-bar {
     font-size: 18px;
     padding: 4px 12px;
+  }
+  .itemsbar {
+    font-size: 16px;
   }
 }
 
