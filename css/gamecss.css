@@ -130,7 +130,9 @@ html {
 
 /* A hint that they're clickable */
 .itemsbar button:hover,
-.itemsbar a:hover {
+.itemsbar a:hover,
+.itemsbar button:focus-visible,
+.itemsbar a:focus-visible {
   text-decoration: underline;
 }
 
